@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StoogeSort.Consola/StoogeSort.Consola.csproj" />
+  <Project Path="StoogeSort.WinForms/StoogeSort.WinForms.csproj" />
+</Solution>
